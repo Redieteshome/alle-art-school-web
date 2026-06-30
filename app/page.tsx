@@ -5,6 +5,8 @@ import StatsBar from "../components/home/StatsBar";
 import Programs from "../components/home/Programs";
 import FeaturedProjects from "@/components/home/FeaturedProjects";
 import NewsSection from "@/components/home/NewsSection";
+import PartnersSection from "@/components/home/Partners";
+
 export default function HomePage() {
   return (
     <main>
@@ -14,6 +16,7 @@ export default function HomePage() {
       <Programs />
       <FeaturedProjects />
       <NewsSection />
+      <PartnersSection />
     </main>
   );
 }

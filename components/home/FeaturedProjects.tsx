@@ -6,7 +6,7 @@ export default function FeaturedProjects() {
   const [hoveredId, setHoveredId] = useState<number | null>(null);
 
   return (
-    <section className="max-w-[1200px] bg-white mx-auto px-3 py-16 font-serif">
+    <section className=" bg-white w-full px-3 py-16 font-serif">
 
       <div className="text-center mb-10">
         <p className="text-xs font-sans font-medium tracking-widest uppercase text-[#C47742] mb-2">

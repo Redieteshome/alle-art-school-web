@@ -23,10 +23,10 @@ export default function Navbar() {
       const currentScrollY = window.scrollY;
 
       if (currentScrollY > lastScrollY) {
-        // scrolling DOWN → hide
+
         setVisible(false);
       } else {
-        // scrolling UP → show
+
         setVisible(true);
       }
 
@@ -43,7 +43,7 @@ export default function Navbar() {
         }`}
     >
       {/* Logo */}
-      <div className="flex items-center gap-3">
+      <Link href="/" className="flex items-center gap-2">
         <Image
           src="/logo.png"
           alt="Alle School of Fine Arts and Design"
@@ -55,7 +55,7 @@ export default function Navbar() {
           <span className="block font-semibold text-gray-900">Alle School of</span>
           <span className="block text-sm text-[#C4996C]">Fine Arts and Design</span>
         </div>
-      </div>
+      </Link>
 
       {/* Links */}
       <ul className="hidden md:flex items-center gap-6">
@@ -71,7 +71,7 @@ export default function Navbar() {
       {/* CTA */}
       <Link
         href="/contact"
-        className="bg-[#C4996C] text-white px-4 py-2 rounded-md hover:bg-gray-800 transition text-sm"
+        className="bg-[#C4996C] text-white px-4 py-2 rounded-md hover:bg-[#C4996C] hover:rounded-xl transition text-sm"
       >
         Contact
       </Link>
