@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { newsList } from "../../data/newsData";
+import { newsList } from "../../data/news";
 import { Calendar } from "lucide-react";
 
 export default function NewsSection() {
@@ -15,7 +15,6 @@ export default function NewsSection() {
         <h2 className="text-4xl font-bold text-[#1A1A1A]">News & Events</h2>
       </div>
 
-
       <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
         {featured.map((item) => (
           <div key={item.id} className="bg-white rounded-lg p-6 flex flex-col gap-3 shadow-sm">
@@ -24,16 +23,13 @@ export default function NewsSection() {
               {item.tag}
             </span>
 
-
             <h3 className="text-base font-semibold text-[#1A1A1A] leading-snug">
               {item.title}
             </h3>
 
-
             <p className="text-sm text-gray-500 leading-relaxed flex-1">
               {item.excerpt}
             </p>
-
 
             <div className="flex items-center gap-2 text-[#C8723A] text-xs">
               <Calendar className="w-4 h-4" />
@@ -46,7 +42,7 @@ export default function NewsSection() {
 
       <div className="text-center">
         <Link
-          href="/news"
+          href="/newsAndEvent"
           className="text-bold text-[#C8723A] border border-[#C8723A] px-6 py-2 hover:bg-[#C8723A] hover:text-white hover:rounded-sm transition-colors"
         >
           View All News

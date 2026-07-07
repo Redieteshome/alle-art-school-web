@@ -51,7 +51,7 @@ export default function ProgramsSection() {
 
       <div className="text-center">
         <Link
-          href="/programs"
+          href="/academics"
           className="text-sm text-[#C47742] border border-[#C47742] px-6 py-2 hover:bg-[#C47742] hover:text-white hover:rounded-2xl transition-colors"
         >
           View All Programs

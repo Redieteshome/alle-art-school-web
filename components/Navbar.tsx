@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import MobileNavbar from "./MobileNavbar";
 
 const navLinks = [
   { label: "About", href: "/about" },
@@ -10,24 +11,26 @@ const navLinks = [
   { label: "Admission", href: "/admission" },
   { label: "Gallery", href: "/gallery" },
   { label: "Research", href: "/research" },
-  { label: "News & Event", href: "/news" },
-  { label: "Evan", href: "/evan" },
+  { label: "News & Event", href: "/newsAndEvent" },
+  { label: "Evagn", href: "/evagn" },
 ];
 
 export default function Navbar() {
   const [visible, setVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
-      if (currentScrollY > lastScrollY) {
-
-        setVisible(false);
-      } else {
-
-        setVisible(true);
+      // Don't hide the navbar while the mobile menu is open
+      if (!menuOpen) {
+        if (currentScrollY > lastScrollY) {
+          setVisible(false);
+        } else {
+          setVisible(true);
+        }
       }
 
       setLastScrollY(currentScrollY);
@@ -35,15 +38,19 @@ export default function Navbar() {
 
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [lastScrollY]);
+  }, [lastScrollY, menuOpen]);
 
   return (
+
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between mx-10 mt-5 px-6 py-4 bg-white shadow-sm transition-transform duration-300 ${visible ? "translate-y-0" : "-translate-y-[200%]"
+      className={`fixed top-5 left-4 right-4 sm:left-10 sm:right-10 z-50 flex items-center justify-between gap-3 px-4 sm:px-6 py-4 bg-white shadow-sm transition-transform duration-300 ${visible ? "translate-y-0" : "-translate-y-[200%]"
         }`}
     >
       {/* Logo */}
-      <Link href="/" className="flex items-center gap-2">
+      <Link
+        href="/"
+        className="flex flex-1 min-w-0 items-center gap-2"
+      >
         <Image
           src="/logo.png"
           alt="Alle School of Fine Arts and Design"
@@ -51,13 +58,17 @@ export default function Navbar() {
           height={40}
           className="rounded"
         />
-        <div className="leading-tight">
-          <span className="block font-semibold text-gray-900">Alle School of</span>
-          <span className="block text-sm text-[#C4996C]">Fine Arts and Design</span>
+        <div className="min-w-0 leading-tight">
+          <span className="block font-semibold text-gray-900 text-sm sm:text-base">
+            Alle School of
+          </span>
+          <span className="block text-xs sm:text-sm text-[#C4996C]">
+            Fine Arts and Design
+          </span>
         </div>
       </Link>
 
-      {/* Links */}
+      {/* Desktop Links */}
       <ul className="hidden md:flex items-center gap-6">
         {navLinks.map((link) => (
           <li key={link.href}>
@@ -68,13 +79,21 @@ export default function Navbar() {
         ))}
       </ul>
 
-      {/* CTA */}
+      {/* Desktop CTA */}
       <Link
         href="/contact"
-        className="bg-[#C4996C] text-white px-4 py-2 rounded-md hover:bg-[#C4996C] hover:rounded-xl transition text-sm"
+        className="hidden md:inline-block bg-[#C4996C] text-white px-4 py-2 rounded-md hover:bg-[#C4996C] hover:rounded-xl transition text-sm"
       >
         Contact
       </Link>
+
+      {/* Mobile Navbar (renders below md breakpoint) */}
+      <MobileNavbar
+        navLinks={navLinks}
+        menuOpen={menuOpen}
+        onToggle={() => setMenuOpen((prev) => !prev)}
+        onClose={() => setMenuOpen(false)}
+      />
     </nav>
   );
 }
