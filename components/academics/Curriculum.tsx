@@ -79,10 +79,13 @@ export default function Curriculum() {
         {/* RIGHT */}
 
         <div className="space-y-7">
-          {curriculum.map((item) => (
+          {curriculum.map((item, index) => (
             <div
               key={item.number}
-              className="flex gap-6 border-b border-[#E5DED5] pb-7"
+              className={`flex gap-6  pb-7 ${index !== curriculum.length - 1
+        ? "border-b border-[#E5DED5]"
+        : ""
+    }`}
             >
               <div
                 className="

@@ -1,11 +1,12 @@
 import Image from "next/image";
+import acadmicsHero from "@/public/acdamicsHero.png"
 
 export default function Hero() {
   return (
     <section className="relative h-[380px] w-full overflow-hidden">
       {/* Background */}
       <Image
-        src="/public/acdamicsHero.png"
+        src={acadmicsHero} 
         alt="Academics"
         fill
         priority
