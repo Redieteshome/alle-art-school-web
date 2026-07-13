@@ -69,10 +69,13 @@ export default function Navbar() {
       </Link>
 
       {/* Desktop Links */}
-      <ul className="hidden md:flex items-center gap-6">
+      <ul className="hidden md:flex items-center gap-8">
         {navLinks.map((link) => (
           <li key={link.href}>
-            <Link href={link.href} className="text-gray-700 hover:text-black transition text-sm">
+            <Link
+              href={link.href}
+              className="relative text-gray-700 text-sm font-medium transition-colors duration-300 hover:text-[#C4996C] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[#C4996C] after:transition-all after:duration-300 hover:after:w-full"
+            >
               {link.label}
             </Link>
           </li>
@@ -82,7 +85,7 @@ export default function Navbar() {
       {/* Desktop CTA */}
       <Link
         href="/contact"
-        className="hidden md:inline-block bg-[#C4996C] text-white px-4 py-2 rounded-md hover:bg-[#C4996C] hover:rounded-xl transition text-sm"
+        className="hidden md:inline-block bg-[#C4996C] text-white px-5 py-2.5 rounded-md text-sm font-medium shadow-sm transition-all duration-300 ease-out hover:bg-[#b3865c] hover:shadow-lg hover:-translate-y-0.5"
       >
         Contact
       </Link>
@@ -92,6 +95,7 @@ export default function Navbar() {
         navLinks={navLinks}
         menuOpen={menuOpen}
         onToggle={() => setMenuOpen((prev) => !prev)}
+
         onClose={() => setMenuOpen(false)}
       />
     </nav>

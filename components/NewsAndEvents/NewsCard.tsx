@@ -13,11 +13,14 @@ export default function NewsCard({ tag, title, excerpt, date, isFeatured, slug }
           {tag}
         </span>
         <h3 className="mt-3 font-semibold text-white">{title}</h3>
-        <p className="mt-2 flex-1 text-sm text-white/90">{excerpt}</p>
-        <div className="mt-4 flex items-center gap-1.5 text-xs text-white/90">
+        <p className="mt-2 flex-1 text-sm text-gray-600">
+          {excerpt || "⚠️ no excerpt in data"}
+        </p>
+        <div className="flex items-center gap-1.5">
           <Calendar className="h-3.5 w-3.5" />
           <time>{date}</time>
         </div>
+
       </Link>
     );
   }
@@ -32,9 +35,11 @@ export default function NewsCard({ tag, title, excerpt, date, isFeatured, slug }
       </span>
       <h3 className="mt-3 font-semibold text-gray-900">{title}</h3>
       <p className="mt-2 flex-1 text-sm text-gray-600">{excerpt}</p>
-      <div className="mt-4 flex items-center gap-1.5 text-xs text-[#C47742]">
-        <Calendar className="h-3.5 w-3.5" />
-        <time>{date}</time>
+      <div className="mt-4 space-y-1 text-xs text-[#C47742]">
+        <div className="flex items-center gap-1.5">
+          <Calendar className="h-3.5 w-3.5" />
+          <time>{date}</time>
+        </div>
       </div>
     </Link>
   );

@@ -51,7 +51,7 @@ export default function OurHistory() {
   return (
     <section className="bg-white px-8 py-20 md:px-16">
       <div className="mx-auto max-w-7xl">
-        <h2 className="mb-12 text-4xl font-extrabold tracking-tight text-neutral-900 md:text-5xl">
+        <h2 className="mb-12 text-4xl font-bold tracking-tight text-neutral-900 md:text-4xl">
           Our History
         </h2>
 
@@ -67,9 +67,9 @@ export default function OurHistory() {
             ))}
           </div>
 
-          <div className="lg:sticky lg:top-8 lg:h-fit">
+          <div className="lg:sticky lg:top-8 mt-5 px-10">
             <img
-              src="/old_building.jpg"
+              src="/old_building.png"
               alt="Alle School of Fine Arts and Design building"
               className="h-full w-full rounded-lg object-cover"
             />

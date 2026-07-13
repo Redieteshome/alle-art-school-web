@@ -7,7 +7,6 @@ export default function NewsSection() {
 
   return (
     <section className="bg-[#faf7f2] py-20 px-6">
-
       <div className="text-center mb-12">
         <p className="text-[#C8723A] text-sm font-medium tracking-widest uppercase mb-2">
           Latest News

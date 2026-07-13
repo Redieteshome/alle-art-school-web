@@ -15,6 +15,7 @@ const projects = [
   {
     id: 4, image: "/image 6.png", category: "Sculpture", year: "2024", title: "Materiality & Memory", artist: "Hana Tesfaye"
   },
+
   {
     id: 5, image: "/image 7.png", category: "Sculpture", year: "2024", title: "Materiality & Memory", artist: "Hana Tesfaye"
   },

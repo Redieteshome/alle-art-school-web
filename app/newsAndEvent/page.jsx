@@ -19,8 +19,8 @@ export default function NewsAndEventPage() {
       />
 
       <section className="mx-auto max-w-6xl space-y-20 px-6 py-14 md:px-12">
-        <NewsSection title="Latest News" items={newsList} />
-        <NewsSection title="Upcoming Events" items={eventList} />
+        <NewsSection title="Latest News" items={newsList} type="news" />
+        <NewsSection title="Upcoming Events" items={eventList} type="event" />
       </section>
     </main>
   );

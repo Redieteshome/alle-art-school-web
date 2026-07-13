@@ -1,11 +1,11 @@
 export default function PartnersSection() {
   const partners = [
-    { name: "Kuda", logo: "/logos/kuda.png" },
-    { name: "Yournotify", logo: "/logos/yournotify.png" },
-    { name: "Orchestrate", logo: "/logos/orchestrate.png" },
-    { name: "RenMoney", logo: "/logos/renmoney.png" },
-    { name: "AlphaX", logo: "/logos/alphax.png" },
-    { name: "Fliqpay", logo: "/logos/fliqpay.png" },
+    { name: "Kuda", logo: "/Frame (3).png" },
+    { name: "Yournotify", logo: "/Frame (2).png" },
+    { name: "Orchestrate", logo: "/Frame (1).png" },
+    { name: "RenMoney", logo: "/Frame.png" },
+    { name: "AlphaX", logo: "/Vector (3).png" },
+    { name: "Fliqpay", logo: "Vector (1).png" },
   ];
 
   return (
@@ -13,7 +13,7 @@ export default function PartnersSection() {
 
       {/* Title */}
       <div className="text-center mb-8">
-        <h2 className="text-sm md:text-base tracking-wide text-gray-700">
+        <h2 className="text-sm md:text-base font-bold md:text-2xl tracking-wide text-gray-700">
           Partners & Collaborations
         </h2>
       </div>

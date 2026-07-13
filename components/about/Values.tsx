@@ -62,7 +62,7 @@ export default function CoreValues() {
     <section className="bg-white px-8 py-20 md:px-16">
       <div className="mx-auto max-w-7xl">
         <p className="mb-2 text-base text-neutral-500">What We Stand For</p>
-        <h2 className="mb-16 text-xl font-bold tracking-tight text-neutral-900 md:text-2xl">
+        <h2 className="mb-16 text-xl font-bold tracking-tight text-neutral-900 md:text-3xl">
           Our Core Values
         </h2>
 

@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import {
   FaFacebook,
   FaInstagram,
@@ -52,20 +53,20 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold text-sm mb-5">School</h4>
             <ul className="space-y-3 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white transition-colors">About</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Academics</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Admission</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Contact</a></li>
+              <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
+              <li><Link href="/academics" className="hover:text-white transition-colors">Academics</Link></li>
+              <li><Link href="/admission" className="hover:text-white transition-colors">Admission</Link></li>
+              <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-white font-semibold text-sm mb-5">Explore</h4>
             <ul className="space-y-3 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white transition-colors">Home</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Gallery</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Research</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">News & Event</a></li>
+              <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
+              <li><Link href="/gallery" className="hover:text-white transition-colors">Gallery</Link></li>
+              <li><Link href="/research" className="hover:text-white transition-colors">Research</Link></li>
+              <li><Link href="/newsAndEvent" className="hover:text-white transition-colors">News & Event</Link></li>
             </ul>
           </div>
 
@@ -74,22 +75,22 @@ export default function Footer() {
             <h4 className="text-white font-semibold text-sm mb-5">Follow Us</h4>
             <ul className="space-y-3 text-sm text-gray-400">
               <li>
-                <a href="#" className="flex items-center gap-2 hover:text-white transition-colors">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors">
                   <FaFacebook className="w-5 h-5 text-[#C8723A]" /> Facebook
                 </a>
               </li>
               <li>
-                <a href="#" className="flex items-center gap-2 hover:text-white transition-colors">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors">
                   <FaInstagram className="w-5 h-5 text-[#C8723A]" /> Instagram
                 </a>
               </li>
               <li>
-                <a href="#" className="flex items-center gap-2 hover:text-white transition-colors">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors">
                   <FaLinkedin className="w-5 h-5 text-[#C8723A]" /> LinkedIn
                 </a>
               </li>
               <li>
-                <a href="#" className="flex items-center gap-2 hover:text-white transition-colors">
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors">
                   <FaYoutube className="w-5 h-5 text-[#C8723A]" /> Youtube
                 </a>
               </li>
@@ -106,9 +107,9 @@ export default function Footer() {
       <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#C8723A]">
         <p>© 2026 copyrights. All rights reserved.</p>
         <div className="flex gap-6 text-gray-400">
-          <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-          <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-          <a href="#" className="hover:text-white transition-colors">Cookies Settings</a>
+          <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+          <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+          <Link href="/cookies" className="hover:text-white transition-colors">Cookies Settings</Link>
         </div>
       </div>
 

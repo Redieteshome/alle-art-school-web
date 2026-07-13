@@ -1,6 +1,6 @@
 export default function AboutSection() {
   return (
-    <section className="bg-white px-20 py-16 flex flex-col md:flex-row items-center gap-10">
+    <section className="bg-white px-6 py-16 sm:px-10 md:px-12 lg:px-16 flex flex-col md:flex-row items-center gap-10">
 
       <div className="flex flex-col flex-1">
 
