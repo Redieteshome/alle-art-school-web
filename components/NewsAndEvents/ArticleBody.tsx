@@ -6,11 +6,7 @@ type ArticleBodyProps = {
   bodyImage?: string;
 };
 
-/**
- * Renders the article as a balanced two-column layout using CSS multi-column,
- * so it reflows correctly regardless of how much text or how many sections
- * a given article has — no manual left/right splitting required.
- */
+
 export default function ArticleBody({ sections, bodyImage }: ArticleBodyProps) {
   return (
     <div className="columns-1 gap-10 md:columns-2">

@@ -1,7 +1,9 @@
+import artwork from "@/public/artwork.png"
+
 export const programs = [
   {
     title: "Bachelor of Fine Arts",
-    image: "/program_image.png",
+    image: artwork,
     description:
       "An intensive studio-based program developing technical mastery, conceptual depth, and critical practice across the fine arts disciplines.",
     tags: [
@@ -15,7 +17,7 @@ export const programs = [
 
   {
     title: "Bachelor of Fine Arts",
-    image: "/program_image.png",
+    image: artwork,
     description:
       "An intensive studio-based program developing technical mastery, conceptual depth, and critical practice across the fine arts disciplines.",
     tags: [
@@ -29,7 +31,7 @@ export const programs = [
 
   {
     title: "Bachelor of Fine Arts",
-    image: "/program_image.png",
+    image: artwork,
     description:
       "An intensive studio-based program developing technical mastery, conceptual depth, and critical practice across the fine arts disciplines.",
     tags: [
@@ -43,7 +45,7 @@ export const programs = [
 
   {
     title: "Bachelor of Fine Arts",
-    image: "/program_image.png",
+    image: artwork,
     description:
       "An intensive studio-based program developing technical mastery, conceptual depth, and critical practice across the fine arts disciplines.",
     tags: [
@@ -59,7 +61,7 @@ export const programs = [
 export const departments = [
   {
     title: "Painting & Drawing",
-    image: "/program_image.png",
+    image: artwork,
     faculty: 12,
     students: 180,
     description:
@@ -67,7 +69,7 @@ export const departments = [
   },
   {
     title: "Painting & Drawing",
-    image: "/program_image.png",
+    image: artwork,
     faculty: 12,
     students: 180,
     description:
@@ -75,7 +77,7 @@ export const departments = [
   },
   {
     title: "Painting & Drawing",
-    image: "/program_image.png",
+    image: artwork,
     faculty: 12,
     students: 180,
     description:
@@ -83,7 +85,7 @@ export const departments = [
   },
   {
     title: "Painting & Drawing",
-    image: "/program_image.png",
+    image: artwork,
     faculty: 12,
     students: 180,
     description:
