@@ -1,11 +1,13 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 
 interface ProgramCardProps {
   title: string;
+  image: string | StaticImageData;
   description: string;
-  image: string;
   tags: string[];
 }
+
+
 
 export default function ProgramCard({
   title,

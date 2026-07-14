@@ -1,10 +1,10 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { FaUserTie } from "react-icons/fa";
 import { IoColorPaletteOutline } from "react-icons/io5";
 
 interface DepartmentCardProps {
   title: string;
-  image: string;
+  image: string | StaticImageData;
   faculty: number;
   students: number;
   description: string;
